@@ -1,4 +1,4 @@
-This functions are clientside ONLY
+**This functions are clientside ONLY**
 
 ## MSK.TriggerCallback
 Trigger Syncron Server Callback
