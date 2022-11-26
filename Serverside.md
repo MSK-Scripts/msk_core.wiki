@@ -1,7 +1,7 @@
 **This functions are serverside ONLY**
 
 ## MSK.RegisterCallback
-Register Syncron Server Callback
+Register Synchron Server Callback
 ```lua
 MSK.RegisterCallback("Callback_Name", function(source, cb, value1, value2)
     cb(value1, value2)
