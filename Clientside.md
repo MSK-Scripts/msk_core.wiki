@@ -4,8 +4,9 @@
 Trigger Syncron Server Callback
 ```lua
 local data, data2 = MSK.TriggerCallback("Callback_Name", value1, value2, ...)
-
--- example
+```
+### Example
+```lua
 local value1 = 'Test'
 local value2 = 'Test2'
 local test1, test2 = MSK.TriggerCallback("Callback_Name", value1, value2)
