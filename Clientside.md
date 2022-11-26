@@ -3,6 +3,7 @@
 ## MSK.TriggerCallback
 Trigger Syncron Server Callback
 ```lua
+-- '...' is as many values as you want to send to the server
 local data, data2 = MSK.TriggerCallback("Callback_Name", value1, value2, ...)
 ```
 ### Example
