@@ -1,6 +1,6 @@
 **[STANDALONE]** Core functions for MSK Scripts
 
-# Export
+## Export
 You have to add this at the top of your clientside and serverside file
 ```lua
 MSK = exports.msk_core:getCoreObject()
