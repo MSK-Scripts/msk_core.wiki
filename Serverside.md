@@ -9,8 +9,9 @@ end)
 ```
 
 ## MSK.AddWebhook
-Discord Webhook *[msk_webhook is NOT required]*
+Discord Webhook
+
+An example can be found here *[msk_webhook is NOT required]*: https://github.com/MSK-Scripts/msk_webhook
 ```lua
--- example can be found here: https://github.com/MSK-Scripts/msk_webhook
 MSK.AddWebhook(webhook, botColor, botName, botAvatar, title, description, fields, footer, time)
 ```
