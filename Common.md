@@ -1,6 +1,7 @@
 This functions are for clientside **AND** serverside
 
-## Debug and Error Logs
+## MSK.logging
+Debug and Error Logs
 ```lua
 MSK.logging(script, code, msg, msg2, msg3)
 
@@ -9,7 +10,8 @@ MSK.logging('[msk_testing]', 'debug', 'Text 1', 'Text 2', 'Text 3')
 MSK.logging('[msk_testing]', 'error', 'Text 1', 'Text 2', 'Text 3')
 ```
 
-## Generate a Random String 
+## MSK.GetRandomLetter
+Generate a Random String 
 ```lua
 MSK.GetRandomLetter(length)
 
@@ -18,7 +20,8 @@ MSK.GetRandomLetter(3) -- abc
 string.upper(MSK.GetRandomLetter(3)) -- ABC
 ```
 
-## Check if a value contains in a table
+## MSK.Table_Contains
+Check if a value contains in a table
 ```lua
 table = {'value_1', 'value_2'}
 
