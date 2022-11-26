@@ -1,0 +1,1 @@
+**[STANDALONE]** Core functions for MSK Scripts
