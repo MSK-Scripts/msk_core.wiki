@@ -1,3 +1,5 @@
+**This functions are serverside ONLY**
+
 ## MSK.RegisterCallback
 Register Syncron Server Callback
 ```lua
