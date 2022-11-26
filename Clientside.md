@@ -1,7 +1,7 @@
 **This functions are clientside ONLY**
 
 ## MSK.TriggerCallback
-Trigger Syncron Server Callback
+Trigger Synchron Server Callback
 ```lua
 -- '...' is as many values as you want to send to the server
 local data, data2 = MSK.TriggerCallback("Callback_Name", value1, value2, ...)
@@ -22,7 +22,10 @@ Add and Delete a timeout
 timeout = MSK.AddTimeout(miliseconds, function()
     -- waits miliseconds time // asyncron
 end)
+```
 
+## MSK.DelTimeout
+```lua
 -- Delete the timeout
 MSK.DelTimeout(timeout)
 ```
