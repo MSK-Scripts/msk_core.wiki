@@ -16,3 +16,13 @@ An example can be found here *[msk_webhook is NOT required]*: https://github.com
 ```lua
 MSK.AddWebhook(webhook, botColor, botName, botAvatar, title, description, fields, footer, time)
 ```
+
+## MSK.Notification
+```lua
+MSK.Notification(source, text)
+```
+
+## MSK.HelpNotification
+```lua
+MSK.HelpNotification(source, text)
+```
