@@ -1,0 +1,1 @@
+If you need help then feel free to contact @Musiker15 at the MSK Scripts Discord
