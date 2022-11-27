@@ -29,3 +29,13 @@ end)
 -- Delete the timeout
 MSK.DelTimeout(timeout)
 ```
+
+## MSK.Notification
+```lua
+MSK.Notification(text)
+```
+
+## MSK.HelpNotification
+```lua
+MSK.HelpNotification(text)
+```
