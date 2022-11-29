@@ -7,6 +7,6 @@ MSK = exports.msk_core:getCoreObject()
 ```
 
 ## Functions
-* [COMMON](https://github.com/MSK-Scripts/msk_core/wiki/Common)
-* [CLIENTSIDE](https://github.com/MSK-Scripts/msk_core/wiki/Clientside)
-* [SERVERSIDE](https://github.com/MSK-Scripts/msk_core/wiki/Serverside)
+* [COMMON](https://github.com/MSK-Scripts/msk_core/wiki/Common) - You can use this functions clientside and serverside
+* [CLIENTSIDE](https://github.com/MSK-Scripts/msk_core/wiki/Clientside) - You can use this functions clientside only
+* [SERVERSIDE](https://github.com/MSK-Scripts/msk_core/wiki/Serverside) - You can use this functions serverside only
