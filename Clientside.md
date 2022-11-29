@@ -39,3 +39,15 @@ MSK.Notification(text)
 ```lua
 MSK.HelpNotification(text)
 ```
+
+## MSK.Draw3DText
+```lua
+MSK.Draw3DText(location, text, size, font)
+```
+**Example**
+* size and font is optional
+```lua
+local location = GetEntityCoords(PlayerPedId())
+MSK.Draw3DText(location, 'This is the Label Text', 1, 0)
+MSK.Draw3DText(location, 'This is the Label Text')
+```
