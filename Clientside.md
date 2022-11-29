@@ -31,21 +31,23 @@ MSK.DelTimeout(timeout)
 ```
 
 ## MSK.Notification
+Show a Noticiation
 ```lua
 MSK.Notification(text)
 ```
 
 ## MSK.HelpNotification
+Show a Help Notification
 ```lua
 MSK.HelpNotification(text)
 ```
 
 ## MSK.Draw3DText
+Draw a 3D Text *(size and font is optional)*
 ```lua
 MSK.Draw3DText(location, text, size, font)
 ```
 **Example**
-* size and font is optional
 ```lua
 local location = GetEntityCoords(PlayerPedId())
 MSK.Draw3DText(location, 'This is the Label Text', 1, 0)
