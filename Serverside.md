@@ -21,3 +21,7 @@ MSK.AddWebhook(webhook, botColor, botName, botAvatar, title, description, fields
 ```lua
 MSK.Notification(source, text)
 ```
+**Example**
+```lua
+MSK.Notification(source, 'This is a Notification')
+```
