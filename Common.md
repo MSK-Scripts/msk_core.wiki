@@ -4,8 +4,9 @@ This functions are for clientside **AND** serverside
 Debug and Error Logs
 ```lua
 MSK.logging(script, code, msg, msg2, msg3)
-
--- example
+```
+**Example**
+```lua
 MSK.logging('[msk_testing]', 'debug', 'Text 1', 'Text 2', 'Text 3')
 MSK.logging('[msk_testing]', 'error', 'Text 1', 'Text 2', 'Text 3')
 ```
@@ -14,8 +15,9 @@ MSK.logging('[msk_testing]', 'error', 'Text 1', 'Text 2', 'Text 3')
 Generate a Random String 
 ```lua
 MSK.GetRandomLetter(length)
-
--- example
+```
+**Example**
+```lua
 MSK.GetRandomLetter(3) -- abc
 string.upper(MSK.GetRandomLetter(3)) -- ABC
 ```
