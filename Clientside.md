@@ -35,11 +35,19 @@ Show a Noticiation
 ```lua
 MSK.Notification(text)
 ```
+**Example**
+```lua
+MSK.Notification('This is a Notification')
+```
 
 ## MSK.HelpNotification
 Show a Help Notification
 ```lua
 MSK.HelpNotification(text)
+```
+**Example**
+```lua
+MSK.HelpNotification('Press ~g~E~s~ to open')
 ```
 
 ## MSK.Draw3DText
