@@ -61,3 +61,23 @@ local location = GetEntityCoords(PlayerPedId())
 MSK.Draw3DText(location, 'This is the Label Text', 1, 0)
 MSK.Draw3DText(location, 'This is the Label Text')
 ```
+
+## MSK.CreateBlip
+Create a Blip for Area, Coord, Entity and Radius
+```lua
+MSK.CreateBlip(action, coords, value)
+```
+**Example**
+```lua
+local location = vector3(-2166.8, 2862.75, 32.81)
+
+CreateThread(function()
+    MSK.CreateBlip('area', location, {width = 3, height = 3})
+
+    MSK.CreateBlip('coord', location, {id = 238, scale = 0.8, color = 26, label = 'Example Blip'})
+
+    MSK.CreateBlip('entity', nil, {entity = entity, friendly = true})
+
+    MSK.CreateBlip('radius', location, {radius = 10})
+end)
+```
