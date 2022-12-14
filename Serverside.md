@@ -63,5 +63,5 @@ action = 'number' -- only number is allowed
 action = 'playerId' -- only a playerId as a number is allowed
 
 val = true -- arguments has to be used
-val = true -- argument is optional but you have to set it as last argument
+val = false -- argument is optional but you have to set it as last argument
 ```
