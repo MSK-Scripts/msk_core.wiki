@@ -35,10 +35,22 @@ MSK.RegisterCommand(name, groups, cb, console, suggestion)
 ```lua
 MSK.RegisterCommand('testCommand', 'admin', cb, console, suggestion)
 MSK.RegisterCommand({'command1, command2', ...}, {'group1', 'group2', ...}, cb, console, suggestion)
+```
 
+**Config.Framework = 'standalone'**
+```lua
 MSK.RegisterCommand('testCommand', 'admin', function(source, args, rawCommand)
     if not args.playerId then args.playerId = source end
     MSK.Notification(args.playerId, 'Command send successfully')
+end, false, {help = 'Just a Test Command', arguments = {
+    {name = 'playerId', help = 'PlayerID', action = 'playerId', val = false},
+}})
+```
+**Config.Framework = 'esx' or Config.Framework = 'qbcore'**
+```lua
+MSK.RegisterCommand('testCommand', 'admin', function(xPlayer, args, rawCommand)
+    if not args.playerId then args.playerId = xPlayer end
+    MSK.Notification(args.playerId.source, 'Command send successfully')
 end, false, {help = 'Just a Test Command', arguments = {
     {name = 'playerId', help = 'PlayerID', action = 'playerId', val = false},
 }})
@@ -49,4 +61,7 @@ end, false, {help = 'Just a Test Command', arguments = {
 action = false -- string or whatever
 action = 'number' -- only number is allowed
 action = 'playerId' -- only a playerId as a number is allowed
+
+val = true -- arguments has to be used
+val = true -- argument is optional but you have to set it as last argument
 ```
