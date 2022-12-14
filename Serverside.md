@@ -31,14 +31,7 @@ Register a Command with a few functions
 MSK.RegisterCommand(name, groups, cb, console, suggestion)
 ```
 
-***Argument Action***
-```lua
-action = false -- string or whatever
-action = 'number' -- only number is allowed
-action = 'playerId' -- only a playerId as a number is allowed
-```
-
-***Example***
+**Example**
 ```lua
 MSK.RegisterCommand('testCommand', 'admin', cb, console, suggestion)
 MSK.RegisterCommand({'command1, command2', ...}, {'group1', 'group2', ...}, cb, console, suggestion)
@@ -49,4 +42,11 @@ MSK.RegisterCommand('testCommand', 'admin', function(source, args, rawCommand)
 end, false, {help = 'Just a Test Command', arguments = {
     {name = 'playerId', help = 'PlayerID', action = 'playerId', val = false},
 }})
+```
+
+**Argument Action**
+```lua
+action = false -- string or whatever
+action = 'number' -- only number is allowed
+action = 'playerId' -- only a playerId as a number is allowed
 ```
