@@ -3,7 +3,7 @@ This functions are for clientside **AND** serverside
 ## MSK.logging
 Debug and Error Logs
 ```lua
-MSK.logging(script, code, msg, msg2, msg3)
+MSK.logging(script, code, ...)
 ```
 **Example**
 ```lua
