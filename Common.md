@@ -7,8 +7,8 @@ MSK.logging(script, code, ...)
 ```
 **Example**
 ```lua
-MSK.logging('[msk_testing]', 'debug', 'Text 1', 'Text 2', 'Text 3')
-MSK.logging('[msk_testing]', 'error', 'Text 1', 'Text 2', 'Text 3')
+MSK.logging('[msk_testing]', 'debug', 'value1', 'value2', ...)
+MSK.logging('[msk_testing]', 'error', 'value1', 'value2', ...)
 ```
 
 ## MSK.GetRandomLetter
