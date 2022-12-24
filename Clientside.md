@@ -11,7 +11,6 @@ local value1 = 'Test'
 local value2 = 'Test2'
 
 local test1, test2 = MSK.TriggerCallback("Callback_Name", value1, value2)
-print(test1, test2) -- Output: Test, Test2
 ```
 
 ## MSK.AddTimeout
