@@ -8,6 +8,8 @@ MSK.RegisterCallback("Callback_Name", function(source, cb, ... --[[multiple valu
 end)
 ```
 **Example**
+
+Look at [MSK.TriggerCallback](https://github.com/MSK-Scripts/msk_core/wiki/Clientside#msktriggercallback)
 ```lua
 MSK.RegisterCallback("Callback_Name", function(source, cb, value1, value2)
     cb(value1, value2)
