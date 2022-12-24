@@ -47,6 +47,7 @@ end, true --[[allowConsole]], true --[[framework]], {help = 'Just a Test Command
 ```
 
 **Argument Action**
+If `framework = true` then source is `xPlayer`
 ```lua
 action = false -- string or whatever
 action = 'number' -- only number is allowed
