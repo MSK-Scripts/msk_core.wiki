@@ -37,22 +37,12 @@ MSK.RegisterCommand('testCommand', 'admin', cb, console, framework, suggestion)
 MSK.RegisterCommand({'command1, command2', ...}, {'group1', 'group2', ...}, cb, console, framework, suggestion)
 ```
 
-**Config.Framework = 'standalone'**
 ```lua
 MSK.RegisterCommand('testCommand', 'admin', function(source, args, rawCommand)
     if not args.playerId then args.playerId = source end
     MSK.Notification(args.playerId, 'Command send successfully')
-end, true, false, {help = 'Just a Test Command', arguments = {
+end, true --[[allowConsole]], false --[[framework]], {help = 'Just a Test Command', arguments = {
     {name = 'playerId', help = 'PlayerID', action = 'playerId', val = true},
-}})
-```
-**Config.Framework = 'esx' or Config.Framework = 'qbcore'**
-```lua
-MSK.RegisterCommand('testCommand', 'admin', function(xPlayer, args, rawCommand)
-    if not args.playerId then args.playerId = xPlayer end
-    MSK.Notification(args.playerId.source, 'Command send successfully')
-end, false, true, {help = 'Just a Test Command', arguments = {
-    {name = 'playerId', help = 'PlayerID', action = 'playerId', val = false},
 }})
 ```
 
