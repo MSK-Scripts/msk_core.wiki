@@ -11,6 +11,7 @@ Look at [MSK.RegisterCallback](https://github.com/MSK-Scripts/msk_core/wiki/Serv
 ```lua
 local value1, value2  = 'Test', 'Test2'
 local data, data2 = MSK.TriggerCallback("Callback_Name", value1, value2)
+print(data, data2) -- Output: 'Test', 'Test2'
 ```
 
 ## MSK.AddTimeout
