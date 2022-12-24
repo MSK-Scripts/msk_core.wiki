@@ -41,7 +41,7 @@ MSK.RegisterCommand({'command1, command2', ...}, {'group1', 'group2', ...}, cb, 
 MSK.RegisterCommand('testCommand', 'admin', function(source, args, rawCommand)
     if not args.playerId then args.playerId = source end
     MSK.Notification(args.playerId, 'Command send successfully')
-end, true --[[allowConsole]], false --[[framework]], {help = 'Just a Test Command', arguments = {
+end, true --[[allowConsole]], true --[[framework]], {help = 'Just a Test Command', arguments = {
     {name = 'playerId', help = 'PlayerID', action = 'playerId', val = true},
 }})
 ```
