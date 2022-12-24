@@ -8,7 +8,6 @@ local data, data2 = MSK.TriggerCallback("Callback_Name", ... --[[multiple values
 **Example**
 ```lua
 local value1, value2  = 'Test', 'Test2'
-
 local test1, test2 = MSK.TriggerCallback("Callback_Name", value1, value2)
 ```
 
