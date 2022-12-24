@@ -28,7 +28,7 @@ MSK.Notification(source, 'This is a Notification')
 ## MSK.RegisterCommand
 Register a Command with a few functions
 ```lua
-MSK.RegisterCommand(name, groups, cb, console, suggestion)
+MSK.RegisterCommand(name, groups, cb, console, framework, suggestion)
 ```
 
 **Example**
