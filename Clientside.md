@@ -3,12 +3,12 @@
 ## MSK.TriggerCallback
 Trigger Synchron Server Callback
 ```lua
-local data, data2 = MSK.TriggerCallback("Callback_Name", ... --[[multiple values]])
+local data = MSK.TriggerCallback("Callback_Name", ... --[[multiple values]])
 ```
 **Example**
 ```lua
 local value1, value2  = 'Test', 'Test2'
-local test1, test2 = MSK.TriggerCallback("Callback_Name", value1, value2)
+local data, data2 = MSK.TriggerCallback("Callback_Name", value1, value2)
 ```
 
 ## MSK.AddTimeout
