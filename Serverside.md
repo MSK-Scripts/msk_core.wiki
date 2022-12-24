@@ -3,8 +3,8 @@
 ## MSK.RegisterCallback
 Register Synchron Server Callback
 ```lua
-MSK.RegisterCallback("Callback_Name", function(source, cb, value1, value2, ...)
-    cb(value1, value2)
+MSK.RegisterCallback("Callback_Name", function(source, cb, ... --[[multiple values]])
+    cb(...)
 end)
 ```
 
