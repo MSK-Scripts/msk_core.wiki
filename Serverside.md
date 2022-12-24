@@ -33,8 +33,8 @@ MSK.RegisterCommand(name, groups, cb, console, suggestion)
 
 **Example**
 ```lua
-MSK.RegisterCommand('testCommand', 'admin', cb, console, suggestion)
-MSK.RegisterCommand({'command1, command2', ...}, {'group1', 'group2', ...}, cb, console, suggestion)
+MSK.RegisterCommand('testCommand', 'admin', cb, console, framework, suggestion)
+MSK.RegisterCommand({'command1, command2', ...}, {'group1', 'group2', ...}, cb, console, framework, suggestion)
 ```
 
 **Config.Framework = 'standalone'**
@@ -42,7 +42,7 @@ MSK.RegisterCommand({'command1, command2', ...}, {'group1', 'group2', ...}, cb, 
 MSK.RegisterCommand('testCommand', 'admin', function(source, args, rawCommand)
     if not args.playerId then args.playerId = source end
     MSK.Notification(args.playerId, 'Command send successfully')
-end, true, {help = 'Just a Test Command', arguments = {
+end, true, false, {help = 'Just a Test Command', arguments = {
     {name = 'playerId', help = 'PlayerID', action = 'playerId', val = true},
 }})
 ```
@@ -51,7 +51,7 @@ end, true, {help = 'Just a Test Command', arguments = {
 MSK.RegisterCommand('testCommand', 'admin', function(xPlayer, args, rawCommand)
     if not args.playerId then args.playerId = xPlayer end
     MSK.Notification(args.playerId.source, 'Command send successfully')
-end, false, {help = 'Just a Test Command', arguments = {
+end, false, true, {help = 'Just a Test Command', arguments = {
     {name = 'playerId', help = 'PlayerID', action = 'playerId', val = false},
 }})
 ```
