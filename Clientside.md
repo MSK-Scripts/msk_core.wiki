@@ -6,6 +6,8 @@ Trigger Synchron Server Callback
 local data = MSK.TriggerCallback("Callback_Name", ... --[[multiple values]])
 ```
 **Example**
+
+Look at [MSK.RegisterCallback](https://github.com/MSK-Scripts/msk_core/wiki/Serverside#mskregistercallback)
 ```lua
 local value1, value2  = 'Test', 'Test2'
 local data, data2 = MSK.TriggerCallback("Callback_Name", value1, value2)
