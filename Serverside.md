@@ -7,6 +7,12 @@ MSK.RegisterCallback("Callback_Name", function(source, cb, ... --[[multiple valu
     cb(...)
 end)
 ```
+**Example**
+```lua
+MSK.RegisterCallback("Callback_Name", function(source, cb, value1, value2)
+    cb(value1, value2)
+end)
+```
 
 ## MSK.AddWebhook
 Discord Webhook
