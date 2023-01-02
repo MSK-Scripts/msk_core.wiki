@@ -39,3 +39,27 @@ else
     -- false
 end
 ```
+
+## MSK.Round
+Round a number
+```lua
+MSK.Round(number, decimal)
+```
+**Example**
+```lua
+local num = 25.8385
+MSK.Round(num) -- Output: 26
+MSK.Round(num, 1) -- Output: 25.8
+MSK.Round(num, 2) -- Output: 25.84
+```
+
+## MSK.Trim
+Trim a string
+```lua
+MSK.Trim(string)
+```
+**Example**
+```lua
+local str = 'Hello World'
+MSK.Trim(string) -- Output: HelloWorld
+```
