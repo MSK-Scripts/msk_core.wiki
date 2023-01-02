@@ -54,7 +54,7 @@ MSK.Round(num, 2) -- Output: 25.84
 ```
 
 ## MSK.Trim
-Trim a string
+Remove all SPACEs in a string
 ```lua
 MSK.Trim(string)
 ```
