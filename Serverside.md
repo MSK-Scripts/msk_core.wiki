@@ -22,6 +22,8 @@ Discord Webhook
 MSK.AddWebhook(webhook, botColor, botName, botAvatar, title, description, fields, footer, time)
 ```
 **Example**
+
+If you don't want to use f.e. `footer` then set `footer = false` to deactivate the `footer`.
 ```lua
 webhook = "https://discordapp.com/api/webhooks/101088",
 botColor = "6205745", -- https://www.mathsisfun.com/hexadecimal-decimal-colors.html
