@@ -49,20 +49,23 @@ MSK.RegisterCommand({'command1, command2', ...}, {'group1', 'group2', ...}, cb, 
 MSK.RegisterCommand('testCommand', 'admin', function(source, args, rawCommand)
     if not args.playerId then args.playerId = source end
     MSK.Notification(args.playerId, 'Command send successfully')
-end, false --[[allowConsole]], false --[[framework]], {help = 'Just a Test Command', arguments = {
+end, false --[[console]], false --[[framework]], {help = 'Just a Test Command', arguments = {
     {name = 'playerId', help = 'PlayerID', action = 'playerId', val = false},
 }})
 
 MSK.RegisterCommand('testCommand', 'admin', function(xPlayer, args, rawCommand)
     local targetPlayer = args.playerId
     MSK.Notification(targetPlayer.source, 'Command send successfully')
-end, false --[[allowConsole]], true --[[framework]], {help = 'Just a Test Command', arguments = {
+end, false --[[console]], true --[[framework]], {help = 'Just a Test Command', arguments = {
     {name = 'playerId', help = 'PlayerID', action = 'playerId', val = true},
 }})
 ```
 
 **Argument Action**
 ```lua
+console = true -- Command can be executed in console
+console = false -- Command can not be executed in console
+
 framework = true -- Use xPlayer
 framework = false -- Use source
 
