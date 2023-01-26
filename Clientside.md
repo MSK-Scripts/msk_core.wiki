@@ -62,7 +62,7 @@ MSK.Draw3DText(location, 'This is the Label Text')
 ```
 
 ## MSK.HasItem
-Checks if you have the item in your inventory
+Checks if you have the item in your inventory *(only for ESX or QBCore)*
 ```lua
 MSK.HasItem(itemName)
 ```
