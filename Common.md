@@ -61,5 +61,16 @@ MSK.Trim(string)
 **Example**
 ```lua
 local str = 'Hello World'
-MSK.Trim(string) -- Output: HelloWorld
+MSK.Trim(str) -- Output: HelloWorld
+```
+
+## MSK.Trim_
+Removes SPACEs in a string
+```lua
+MSK.Trim_(string)
+```
+**Example**
+```lua
+local str = '! ABC 123 !'
+MSK.Trim_(str) -- Output: !ABC 123!
 ```
