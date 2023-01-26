@@ -60,3 +60,13 @@ local location = GetEntityCoords(PlayerPedId())
 MSK.Draw3DText(location, 'This is the Label Text', 1, 0)
 MSK.Draw3DText(location, 'This is the Label Text')
 ```
+
+## MSK.HasItem
+Checks if you have the item in your inventory
+```lua
+MSK.HasItem(itemName)
+```
+**Example**
+```lua
+local hasItem = MSK.HasItem('bread') -- returns: name, label, count
+```
