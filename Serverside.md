@@ -94,3 +94,15 @@ action = 'playerId' -- only a playerId as a number is allowed
 val = true -- arguments has to be used
 val = false -- argument is optional but you have to set it as last argument
 ```
+
+## MSK.HasItem
+Checks if you have the item in your inventory *(only for ESX or QBCore)*
+```lua
+MSK.HasItem(xPlayer, item)
+```
+**Example**
+```lua
+local xPlayer = ESX.GetPlayerFromId(source) -- ESX
+local xPlayer = QBCore.Functions.GetPlayer(source) -- QBCore
+local hasItem = MSK.HasItem(xPlayer, 'bread') -- returns: name, label, count
+```
