@@ -54,23 +54,13 @@ MSK.Round(num, 2) -- Output: 25.84
 ```
 
 ## MSK.Trim
-Remove all SPACEs in a string
-```lua
-MSK.Trim(string)
-```
-**Example**
-```lua
-local str = 'Hello World'
-MSK.Trim(str) -- Output: HelloWorld
-```
-
-## MSK.Trim_
 Removes SPACEs in a string
 ```lua
-MSK.Trim_(string)
+MSK.Trim(string, bool --[[optional]])
 ```
 **Example**
 ```lua
-local str = '! ABC 123 !'
-MSK.Trim_(str) -- Output: !ABC 123!
+local str = ' Hello World '
+MSK.Trim(str) -- Output: HelloWorld --[[Removes ALL spaces]]
+MSK.Trim(str, true) -- Output: Hello World --[[Removes leading and trailing spaces]]
 ```
