@@ -64,3 +64,14 @@ local str = ' Hello World '
 MSK.Trim(str) -- Output: HelloWorld --[[Removes ALL spaces]]
 MSK.Trim(str, true) -- Output: Hello World --[[Removes leading and trailing spaces]]
 ```
+
+## MSK.Comma
+Let your Number look like 1.000 f.e. for UIs, etc.
+```lua
+MSK.Comma(number, tag) -- tag is optional
+```
+**Example**
+```lua
+MSK.Comma(1000) -- Output: 1.000
+MSK.Comma(1000, ',') -- Output: 1,000
+```
