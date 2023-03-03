@@ -9,9 +9,7 @@ MSK = exports.msk_core:getCoreObject()
 ## Import
 You can add the following to the fxmanifest.lua to get MSK
 ```lua
-shared_scripts {
-    '@msk_core/import.lua'
-}
+shared_script '@msk_core/import.lua'
 ```
 
 ## Functions
