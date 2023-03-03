@@ -1,6 +1,6 @@
 **[STANDALONE]** Core functions for MSK Scripts
 
-You can use the Export or the Import.
+You can use the Export or the Import to get the MSK table.
 
 ## Export
 You have to add this at the top of your clientside and serverside file
