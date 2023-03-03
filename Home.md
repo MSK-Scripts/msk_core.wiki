@@ -6,6 +6,14 @@ You have to add this at the top of your clientside and serverside file
 MSK = exports.msk_core:getCoreObject()
 ```
 
+## Import
+You can add the following to the fxmanifest.lua to get MSK
+```lua
+shared_scripts {
+    '@msk_core/import.lua'
+}
+```
+
 ## Functions
 * [COMMON](https://github.com/MSK-Scripts/msk_core/wiki/Common) - *clientside **AND** serverside functions*
 * [CLIENTSIDE](https://github.com/MSK-Scripts/msk_core/wiki/Clientside) - *clientside functions only*
