@@ -30,7 +30,7 @@ MSK.DelTimeout(timeout)
 ```
 
 ## MSK.Notification
-Show a Noticiation
+Show a Notification
 ```lua
 MSK.Notification(text)
 ```
@@ -50,7 +50,7 @@ MSK.HelpNotification('Press ~g~E~s~ to open')
 ```
 
 ## MSK.AdvancedNotification
-Show a Picture Noticiation
+Show a Picture Notification
 ```lua
 MSK.AdvancedNotification(text, title, subtitle, icon, flash, icontype)
 ```
