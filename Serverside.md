@@ -51,6 +51,16 @@ MSK.Notification(source, text)
 MSK.Notification(source, 'This is a Notification')
 ```
 
+## MSK.AdvancedNotification
+Show a Picture Noticiation
+```lua
+MSK.AdvancedNotification(source, text, title, subtitle, icon, flash, icontype)
+```
+**Example**
+```lua
+MSK.AdvancedNotification(source, 'This is a Notification', 'Title', 'Subtitle', 'CHAR_HUMANDEFAULT', true, 1)
+```
+
 ## MSK.RegisterCommand
 Register a Command with a few functions
 ```lua
