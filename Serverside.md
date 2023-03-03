@@ -55,6 +55,7 @@ MSK.Notification(source, 'This is a Notification')
 ## MSK.AdvancedNotification
 Shows a Picture Notification
 ```lua
+-- flash and iconType are optional
 MSK.AdvancedNotification(source, text, title, subtitle, icon, flash, icontype)
 ```
 **Example**
