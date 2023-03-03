@@ -43,6 +43,7 @@ time = "%d/%m/%Y %H:%M:%S" -- format: "day/month/year hour:minute:second"
 ```
 
 ## MSK.Notification
+Shows a Notification
 ```lua
 MSK.Notification(source, text)
 ```
@@ -52,7 +53,7 @@ MSK.Notification(source, 'This is a Notification')
 ```
 
 ## MSK.AdvancedNotification
-Show a Picture Noticiation
+Shows a Picture Notification
 ```lua
 MSK.AdvancedNotification(source, text, title, subtitle, icon, flash, icontype)
 ```
