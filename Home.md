@@ -1,7 +1,7 @@
 **[STANDALONE]** Core functions for MSK Scripts
 
 ## Important
-You can use only the Export **OR** the Import!
+You can only use the Export **OR** the Import!
 
 ## Export
 You have to add this at the top of your clientside and serverside file
