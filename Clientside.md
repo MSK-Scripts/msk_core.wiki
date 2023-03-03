@@ -49,6 +49,16 @@ MSK.HelpNotification(text)
 MSK.HelpNotification('Press ~g~E~s~ to open')
 ```
 
+## MSK.AdvancedNotification
+Show a Picture Noticiation
+```lua
+MSK.AdvancedNotification(text, title, subtitle, icon, flash, icontype)
+```
+**Example**
+```lua
+MSK.AdvancedNotification('This is a Notification', 'Title', 'Subtitle', 'CHAR_HUMANDEFAULT', true, 1)
+```
+
 ## MSK.Draw3DText
 Draw a 3D Text *(size and font is optional)*
 ```lua
