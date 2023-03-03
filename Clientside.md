@@ -52,6 +52,7 @@ MSK.HelpNotification('Press ~g~E~s~ to open')
 ## MSK.AdvancedNotification
 Show a Picture Notification
 ```lua
+-- flash and iconType are optional
 MSK.AdvancedNotification(text, title, subtitle, icon, flash, icontype)
 ```
 **Example**
