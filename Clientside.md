@@ -14,21 +14,6 @@ local data, data2 = MSK.TriggerCallback("Callback_Name", value1, value2)
 print(data, data2) -- Output: 'Test', 'Test2'
 ```
 
-## MSK.AddTimeout
-Add and Delete a timeout
-```lua
--- Add a timeout
-timeout = MSK.AddTimeout(miliseconds, function()
-    -- waits miliseconds time // asyncron
-end)
-```
-
-## MSK.DelTimeout
-```lua
--- Delete the timeout
-MSK.DelTimeout(timeout)
-```
-
 ## MSK.Notification
 Show a Notification
 ```lua
