@@ -22,6 +22,21 @@ MSK.GetRandomLetter(3) -- abc
 string.upper(MSK.GetRandomLetter(3)) -- ABC
 ```
 
+## MSK.AddTimeout
+Add and Delete a timeout
+```lua
+-- Add a timeout
+timeout = MSK.AddTimeout(miliseconds, function()
+    -- waits miliseconds time // asyncron
+end)
+```
+
+## MSK.DelTimeout
+```lua
+-- Delete the timeout
+MSK.DelTimeout(timeout)
+```
+
 ## MSK.Table_Contains
 Check if a value contains in a table
 ```lua
