@@ -15,7 +15,7 @@ print(data, data2) -- Output: 'Test', 'Test2'
 ```
 
 ## MSK.Notification
-Show a Notification
+Show a Notification. Look at [msk_notify](https://github.com/MSK-Scripts/msk_notify) for better understanding.
 ```lua
 MSK.Notification(message, info, duration, playSound)
 ```
