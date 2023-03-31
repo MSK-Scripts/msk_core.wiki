@@ -17,11 +17,11 @@ print(data, data2) -- Output: 'Test', 'Test2'
 ## MSK.Notification
 Show a Notification
 ```lua
-MSK.Notification(text)
+MSK.Notification(message, info, duration, playSound)
 ```
 **Example**
 ```lua
-MSK.Notification('This is a Notification')
+MSK.Notification('This is a Notification', 'default', 5000, true)
 ```
 
 ## MSK.HelpNotification
