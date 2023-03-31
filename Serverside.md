@@ -43,13 +43,13 @@ time = "%d/%m/%Y %H:%M:%S" -- format: "day/month/year hour:minute:second"
 ```
 
 ## MSK.Notification
-Shows a Notification
+Shows a Notification. Look at [msk_notify](https://github.com/MSK-Scripts/msk_notify) for better understanding.
 ```lua
-MSK.Notification(source, text)
+MSK.Notification(source, message, info, duration, playSound)
 ```
 **Example**
 ```lua
-MSK.Notification(source, 'This is a Notification')
+MSK.Notification(source, 'This is a Notification', 'default', 5000, true)
 ```
 
 ## MSK.AdvancedNotification
