@@ -90,3 +90,13 @@ MSK.Comma(number, tag) -- tag is optional
 MSK.Comma(1000) -- Output: 1.000
 MSK.Comma(1000, ',') -- Output: 1,000
 ```
+
+## MSK.Split
+Splits a string into two different strings
+```lua
+local string = 'license:12345678'
+print(MSK.Split(string, ':')[1], MSK.Split(string, ':')[2]) -- Output: license, 12345678
+
+local string2 = '25M'
+print(MSK.Split(string, 'M')[1]) -- Output: 25
+```
