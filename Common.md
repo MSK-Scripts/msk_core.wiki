@@ -98,5 +98,5 @@ local string = 'license:12345678'
 print(MSK.Split(string, ':')[1], MSK.Split(string, ':')[2]) -- Output: license, 12345678
 
 local string2 = '25M'
-print(MSK.Split(string, 'M')[1]) -- Output: 25
+print(MSK.Split(string2, 'M')[1]) -- Output: 25
 ```
