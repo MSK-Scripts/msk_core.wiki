@@ -43,13 +43,13 @@ time = "%d/%m/%Y %H:%M:%S" -- format: "day/month/year hour:minute:second"
 ```
 
 ## MSK.Notification
-Shows a Notification. Look at [msk_notify](https://github.com/MSK-Scripts/msk_notify) for better understanding.
+Show a Notification. `info` and `duration` is optional. Look at [Flipz-Alert](https://github.com/Musiker15/Flipz-Alert) for better understanding.
 ```lua
-MSK.Notification(source, message, info, duration, playSound)
+MSK.Notification(source, title, message, info, duration)
 ```
 **Example**
 ```lua
-MSK.Notification(source, 'This is a Notification', 'default', 5000, true)
+MSK.Notification(source, 'Title', 'This is a Notification', 'general', 5000)
 ```
 
 ## MSK.AdvancedNotification
