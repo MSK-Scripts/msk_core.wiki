@@ -15,13 +15,13 @@ print(data, data2) -- Output: 'Test', 'Test2'
 ```
 
 ## MSK.Notification
-Show a Notification. Look at [msk_notify](https://github.com/MSK-Scripts/msk_notify) for better understanding.
+Show a Notification. Look at [Flipz-Alert](https://github.com/Musiker15/Flipz-Alert) for better understanding.
 ```lua
-MSK.Notification(message, info, duration, playSound)
+MSK.Notification(title, message, info, duration)
 ```
 **Example**
 ```lua
-MSK.Notification('This is a Notification', 'default', 5000, true)
+MSK.Notification('Title', 'This is a Notification', 'default', 5000)
 ```
 
 ## MSK.HelpNotification
