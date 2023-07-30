@@ -3,23 +3,23 @@ This functions are for clientside **AND** serverside
 ## MSK.logging
 Debug and Error Logs
 ```lua
-MSK.logging(script, code, ...)
+MSK.logging(code, ...)
 ```
 **Example**
 ```lua
-MSK.logging('[msk_testing]', 'debug', 'value1', 'value2', ...)
-MSK.logging('[msk_testing]', 'error', 'value1', 'value2', ...)
+MSK.logging('debug', 'value1', 'value2', ...)
+MSK.logging('error', 'value1', 'value2', ...)
 ```
 
-## MSK.GetRandomLetter
+## MSK.GetRandomString
 Generate a Random String 
 ```lua
-MSK.GetRandomLetter(length)
+MSK.GetRandomString(length)
 ```
 **Example**
 ```lua
-MSK.GetRandomLetter(3) -- abc
-string.upper(MSK.GetRandomLetter(3)) -- ABC
+MSK.GetRandomString(3) -- abc
+string.upper(MSK.GetRandomString(3)) -- ABC
 ```
 
 ## MSK.AddTimeout
@@ -99,4 +99,27 @@ print(MSK.Split(string, ':')[1], MSK.Split(string, ':')[2]) -- Output: license, 
 
 local string2 = '25M'
 print(MSK.Split(string2, 'M')[1]) -- Output: 25
+```
+
+## MSK.DumpTable
+Dumps the given table to a readable string with a tree structure.
+```lua
+local dumpTable = {
+  ['test'] = {name = 'test', action = '123'},
+  test2 = {name = 'test2', action = '456'},
+}
+print(MSK.DumpTable(dumpTable))
+```
+**Output:**
+```lua
+{
+  ["test"] = {
+    ["action"] = 123,
+    ["name"] = test,
+  },
+  ["test2"] = {
+    ["action"] = 456,
+    ["name"] = test2,
+  },
+}
 ```
