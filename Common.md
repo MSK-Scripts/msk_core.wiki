@@ -77,8 +77,8 @@ MSK.Trim(string, bool --[[optional]])
 **Example**
 ```lua
 local str = ' Hello World '
-MSK.Trim(str) -- Output: HelloWorld --[[Removes ALL spaces]]
-MSK.Trim(str, true) -- Output: Hello World --[[Removes leading and trailing spaces]]
+MSK.Trim(str) -- Output: 'HelloWorld' --[[Removes ALL spaces]]
+MSK.Trim(str, true) -- Output: 'Hello World' --[[Removes leading and trailing spaces]]
 ```
 
 ## MSK.Comma
