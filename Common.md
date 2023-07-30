@@ -7,6 +7,7 @@ MSK.logging(code, ...)
 ```
 **Example**
 ```lua
+MSK.logging('info', 'value1', 'value2', ...)
 MSK.logging('debug', 'value1', 'value2', ...)
 MSK.logging('error', 'value1', 'value2', ...)
 ```
