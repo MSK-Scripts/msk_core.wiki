@@ -66,3 +66,21 @@ MSK.HasItem(itemName)
 ```lua
 local hasItem = MSK.HasItem('bread') -- returns: name, label, count
 ```
+## MSK.Input
+Opens an Input Window
+```lua
+-- Small Input Window
+MSK.Input('This is a Header', 'This is a Placeholder', function(input)
+    if not input then return end
+
+    print(input)
+end)
+
+-- Big Input Window
+MSK.Input('This is a Header', 'This is a Placeholder', true, function(input)
+    if not input then return end
+
+    print(input)
+end)
+```
+You can use `MSK.Input` or `exports.msk_core:openInput`
