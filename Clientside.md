@@ -9,13 +9,11 @@ end)
 ```
 
 ## MSK.TriggerCallback
-Trigger Synchron Server Callback
+Trigger Synchron Server Callback *([MSK.RegisterCallback](https://github.com/MSK-Scripts/msk_core/wiki/Serverside#mskregistercallback))*
 ```lua
 local data = MSK.TriggerCallback("Callback_Name", ...)
 ```
 **Example**
-
-Look at [MSK.RegisterCallback](https://github.com/MSK-Scripts/msk_core/wiki/Serverside#mskregistercallback)
 ```lua
 local value1, value2  = 'Test', 'Test2'
 local data, data2 = MSK.TriggerCallback("Callback_Name", value1, value2)
