@@ -1,7 +1,7 @@
 **This functions are clientside ONLY**
 
 ## MSK.RegisterCallback
-Register Synchron Client Callback *(https://github.com/MSK-Scripts/msk_core/wiki/Serverside#msktriggercallback)*
+Register Synchron Client Callback *([MSK.TriggerCallback](https://github.com/MSK-Scripts/msk_core/wiki/Serverside#msktriggercallback))*
 ```lua
 MSK.RegisterCallback("Callback_Name", function(source, cb, ...)
     cb(...)
