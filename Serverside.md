@@ -122,3 +122,21 @@ local xPlayer = ESX.GetPlayerFromId(source) -- ESX
 local xPlayer = QBCore.Functions.GetPlayer(source) -- QBCore
 local hasItem = MSK.HasItem(xPlayer, 'bread') -- returns: name, label, count
 ```
+
+## MSK.GetPlayer
+Get the Player from PlayerId, Identifier, CitizenId or Phone. This works for ESX and QBCore.
+```lua
+local xPlayer = MSK.GetPlayer({source = playerId})
+local xPlayer = MSK.GetPlayer({identifier = playerIdentifier})
+local xPlayer = MSK.GetPlayer({citizenid = playerCitizenId})
+local xPlayer = MSK.GetPlayer({phone = 123456789})
+```
+
+## MSK.GetPlayers
+Get all the Players on the server.
+```lua
+local Players = MSK.GetPlayers() -- returns all players on the server
+local Players = MSK.GetPlayers('job', 'police') -- returns only players with that specified job
+local Players = MSK.GetPlayers('gang', 'bloods') -- returns only players with that specified gang *(Only QBCore)*
+local Players = MSK.GetPlayers('group', 'admin') -- returns only player that have the group/permission 'admin'
+```
