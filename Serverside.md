@@ -3,17 +3,24 @@
 ## MSK.RegisterCallback
 Register Synchron Server Callback
 ```lua
-MSK.RegisterCallback("Callback_Name", function(source, cb, ... --[[multiple values]])
+MSK.RegisterCallback("Callback_Name", function(source, cb, ...)
     cb(...)
 end)
 ```
+Look at [MSK.TriggerCallback](https://github.com/MSK-Scripts/msk_core/wiki/Clientside#msktriggercallback)
+
+## MSK.TriggerCallback
+Trigger Synchron Client Callback
+```lua
+local data = MSK.TriggerCallback("Callback_Name", source, ...)
+```
 **Example**
 
-Look at [MSK.TriggerCallback](https://github.com/MSK-Scripts/msk_core/wiki/Clientside#msktriggercallback)
+Look at [MSK.RegisterCallback](https://github.com/MSK-Scripts/msk_core/wiki/Serverside#mskregistercallback)
 ```lua
-MSK.RegisterCallback("Callback_Name", function(source, cb, value1, value2)
-    cb(value1, value2)
-end)
+local value1, value2  = 'Test', 'Test2'
+local data, data2 = MSK.TriggerCallback("Callback_Name", source, value1, value2)
+print(data, data2) -- Output: 'Test', 'Test2'
 ```
 
 ## MSK.AddWebhook
