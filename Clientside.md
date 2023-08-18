@@ -101,5 +101,6 @@ UnregisterPedheadshot(mugshot) -- You have to call this to delete the unregister
 **Example**
 ```lua
 local mugshot, mugshotStr = MSK.GetPedMugshot(PlayerPedId(), true) -- transparent = whether transparent background or not
+MSK.AdvancedNotification('Message', 'Title', 'Subtitle', mugshotStr)
 UnregisterPedheadshot(mugshot)
 ```
