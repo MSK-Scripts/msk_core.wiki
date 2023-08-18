@@ -90,4 +90,16 @@ MSK.Input('This is a Header', 'This is a Placeholder', true, function(input)
 
     print(input)
 end)
+```^
+
+## MSK.GetPedMugshot
+Get the PedMugshot from a specific Ped.
+```lua
+local mugshot, mugshotStr = MSK.GetPedMugshot(ped, transparent --[[boolean]])
+UnregisterPedheadshot(mugshot) -- You have to call this to delete the unregister the mugshot after use
+```
+**Example**
+```lua
+local mugshot, mugshotStr = MSK.GetPedMugshot(PlayerPedId(), true) -- transparent = whether transparent background or not
+UnregisterPedheadshot(mugshot)
 ```
