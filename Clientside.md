@@ -90,7 +90,7 @@ MSK.Input('This is a Header', 'This is a Placeholder', true, function(input)
 
     print(input)
 end)
-```^
+```
 
 ## MSK.GetPedMugshot
 Get the PedMugshot from a specific Ped.
