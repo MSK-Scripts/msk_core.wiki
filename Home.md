@@ -3,6 +3,8 @@
 ## Important
 You can only use the Export **OR** the Import!
 
+The Import is already integraded in our Scripts, so you don't have to anything if you use a script from us.
+
 ## Export
 You have to add this at the top of your clientside and serverside file
 ```lua
