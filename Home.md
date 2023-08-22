@@ -1,7 +1,7 @@
 **[STANDALONE]** Core functions for MSK Scripts
 
 ## Important
-You can only use the Export **OR** the Import!
+You can only use the Export **OR** the Import but Import Method is recommended.
 
 The Import is already integraded in our Scripts, so you don't have to anything if you use a script from us.
 
