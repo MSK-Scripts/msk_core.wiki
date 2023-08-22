@@ -1,17 +1,17 @@
 **This functions are serverside ONLY**
 
-## MSK.RegisterCallback
+## MSK.RegisterServerCallback
 Register Synchron Server Callback *([MSK.TriggerCallback](https://github.com/MSK-Scripts/msk_core/wiki/Clientside#msktriggercallback))*
 ```lua
-MSK.RegisterCallback("Callback_Name", function(source, cb, ...)
+MSK.RegisterServerCallback("Callback_Name", function(source, cb, ...)
     cb(...)
 end)
 ```
 
-## MSK.TriggerCallback
-Trigger Synchron Client Callback *([MSK.RegisterCallback](https://github.com/MSK-Scripts/msk_core/wiki/Clientside#mskregistercallback))*
+## MSK.TriggerClientCallback
+Trigger Synchron Client Callback *([MSK.RegisterClientCallback](https://github.com/MSK-Scripts/msk_core/wiki/Clientside#mskregistercallback))*
 ```lua
-local data = MSK.TriggerCallback("Callback_Name", source, ...)
+local data = MSK.TriggerClientCallback("Callback_Name", source, ...)
 ```
 **Example**
 ```lua
