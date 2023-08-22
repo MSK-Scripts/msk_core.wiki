@@ -16,7 +16,7 @@ local data = MSK.TriggerClientCallback("Callback_Name", source, ...)
 **Example**
 ```lua
 local value1, value2  = 'Test', 'Test2'
-local data, data2 = MSK.TriggerCallback("Callback_Name", source, value1, value2)
+local data, data2 = MSK.TriggerClientCallback("Callback_Name", source, value1, value2)
 print(data, data2) -- Output: 'Test', 'Test2'
 ```
 
