@@ -104,3 +104,18 @@ local mugshot, mugshotStr = MSK.GetPedMugshot(PlayerPedId(), true) -- transparen
 MSK.AdvancedNotification('Message', 'Title', 'Subtitle', mugshotStr)
 UnregisterPedheadshot(mugshot)
 ```
+## MSK.ProgressStart
+Shows a progressbar. `color` is optional and can be set in `config.lua`.
+```lua
+MSK.ProgressStart(time, text, color)
+```
+**Example**
+```lua
+MSK.ProgressStart(5000, 'Progressing...') -- default color set in config.lua
+MSK.ProgressStart(5000, 'Progressing...', "#5eb131") -- custom color
+```
+## MSK.ProgressStop
+Stops the current ProgressBar.
+```lua
+MSK.ProgressStop()
+```
