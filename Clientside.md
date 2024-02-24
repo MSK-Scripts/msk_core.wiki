@@ -3,8 +3,8 @@
 ## MSK.RegisterClientCallback
 Register Synchron Client Callback *([MSK.TriggerClientCallback](https://github.com/MSK-Scripts/msk_core/wiki/Serverside#msktriggerclientcallback))*
 ```lua
-MSK.RegisterClientCallback("Callback_Name", function(source, cb, ...)
-    cb(...)
+MSK.RegisterClientCallback("Callback_Name", function(playerId, ...)
+    return ...
 end)
 ```
 
