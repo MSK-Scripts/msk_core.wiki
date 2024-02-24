@@ -1,10 +1,18 @@
 **This functions are serverside ONLY**
 
-## MSK.RegisterServerCallback
+## MSK.RegisterServerCallback [OUTDATED]
 Register Synchron Server Callback *([MSK.TriggerServerCallback](https://github.com/MSK-Scripts/msk_core/wiki/Clientside#msktriggerservercallback))*
 ```lua
 MSK.RegisterServerCallback("Callback_Name", function(source, cb, ...)
     cb(...)
+end)
+```
+
+## MSK.Register
+Register Synchron Server Callback *([MSK.Trigger](https://github.com/MSK-Scripts/msk_core/wiki/Clientside#msktrigger))*
+```lua
+MSK.RegisterServerCallback("Callback_Name", function(source, ...)
+    return ...
 end)
 ```
 
