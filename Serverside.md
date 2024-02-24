@@ -9,7 +9,7 @@ end)
 ```
 
 ## MSK.Register
-Register Synchron Server Callback *([MSK.Trigger](https://github.com/MSK-Scripts/msk_core/wiki/Clientside#msktrigger))*
+Register Synchron Server Callback *([MSK.TriggerServerCallback](https://github.com/MSK-Scripts/msk_core/wiki/Clientside#msktriggerservercallback))*
 ```lua
 MSK.Register("Callback_Name", function(source, ...)
     return ...
