@@ -1,7 +1,7 @@
 **This functions are serverside ONLY**
 
 ## MSK.RegisterServerCallback *[OUTDATED]*
-This Method is outdated but still works... Please use the new Function **MSK.Register** instead!
+This Method is outdated but still works until next update... Please use the new Function **MSK.Register** instead!
 
 Register Synchron Server Callback *([MSK.TriggerServerCallback](https://github.com/MSK-Scripts/msk_core/wiki/Clientside#msktriggerservercallback))*
 ```lua
